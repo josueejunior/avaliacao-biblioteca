@@ -247,5 +247,3 @@ elementos necessários para a criação do consumo das rotas, respeitando o padr
         - Tipagem de código
 - Enviar o link do repositório clonado com o teste finalizado
 - **Não** é permitido o uso de consultas em ferramentas de IA, a ideia do teste é avaliar o conhecimento do candidato
-#   a v a l i a c a o - b i b l i o t e c a  
- 
